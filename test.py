@@ -2,6 +2,8 @@ import os
 import pandas as pd
 from sklearn.feature_extraction.text import CountVectorizer
 
+import utils.transport
+import utils.session
 # Step 1: Create a dictionary, convert it to a pandas dataframe
 def create_dataframe():
     data = {
